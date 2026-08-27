@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+/* Custom styles */
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Ensure Poppins is applied to all text elements */
+h1, h2, h3, h4, h5, h6, p, span, a, button, input, label {
+  font-family: 'Poppins', sans-serif;
+}
+
